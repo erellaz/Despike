@@ -5,16 +5,16 @@ Since the star flux is also estimated by the inversion during fitting, saturated
 Developed and tested as a PixInsight script.
 
 #  Installation
-&#10003;	Copy the release (Despike.js with its README, this guide and the license) into a folder of your choice.
-&#10003;	In PixInsight, open Script › Feature Scripts…, click Add, select that folder, then click Done.
-&#10003;	The script appears as Script › BlackRig › Despike.
+&#10003;	Copy the release (Despike.js with its README, this guide and the license) into a folder of your choice.  
+&#10003;	In PixInsight, open Script › Feature Scripts…, click Add, select that folder, then click Done.  
+&#10003;	The script appears as Script › BlackRig › Despike.  
 
 #  Input data for the script
-&#10003;	A linear mono master: integrated from registered subs and not stretched. RGB images are not implemented: extract the channels first and run Despike on each channel.
-&#10003;	Stars with spikes from straight spider vanes: vanes across the aperture (a 4-vane cross gives 4 spikes, also tested on 3 vanes with 6 spikes, eg: Moana telescope), each vane a single plate or a double one. Other spikes (curved vanes, a mask, internal reflections) are not modelled.
-&#10003;	The optics must be known: aperture, focal length, central obstruction (diameter ratio), pixel size (binning included) and filter bandwidth. The vane widths are not needed: they are fitted.
-&#10003;	Pixel values in PixInsight convention [0, 1], with saturated pixels at or near 1: the fits leave out the pixels at or above 0.98. Seeing estimated from unsaturated stars.
-&#10003;	Use Masters from integration, not deconvolved or noise-reduced images: their noise no longer grows with the light as the fit assumes.
+&#10003;	A linear mono master: integrated from registered subs and not stretched. RGB images are not implemented: extract the channels first and run Despike on each channel.  
+&#10003;	Stars with spikes from straight spider vanes: vanes across the aperture (a 4-vane cross gives 4 spikes, also tested on 3 vanes with 6 spikes, eg: Moana telescope), each vane a single plate or a double one. Other spikes (curved vanes, a mask, internal reflections) are not modelled.  
+&#10003;	The optics must be known: aperture, focal length, central obstruction (diameter ratio), pixel size (binning included) and filter bandwidth. The vane widths are not needed: they are fitted.  
+&#10003;	Pixel values in PixInsight convention [0, 1], with saturated pixels at or near 1: the fits leave out the pixels at or above 0.98. Seeing estimated from unsaturated stars.  
+&#10003;	Use Masters from integration, not deconvolved or noise-reduced images: their noise no longer grows with the light as the fit assumes.  
 
 # Examples
 ![Example 1: Luminance Master](Despike1.png)
