@@ -20,6 +20,6 @@ Developed and tested as a PixInsight script.
 # Examples
 ![Example 1: Luminance Master](Despike1.png)
 ![Example 1: Luminance Master, zoom](Despike1-zoom.png)
-![Example 2: Red Master](Despike2.png)
+![Example 2: Red Master](Despike2-zoom.png)
 ![Example 3: PixInsight script menu](Menu.png)
 
