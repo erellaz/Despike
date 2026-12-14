@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/267206772.svg)](https://doi.org/10.5281/zenodo.25130686)
 This is an algorithm to process astronomical images from a telescope. Those images typically have halos around the stars, as well as diffraction patterns due to the vanes holding the secondary mirror. The script here, to be used in Astronomical images processing software PixInsight, can remove those spikes and halos.
 
 # Despike
