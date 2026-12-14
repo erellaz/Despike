@@ -11,6 +11,19 @@ Developed and tested as a PixInsight script.
 &#10003;	In PixInsight, open Script › Feature Scripts…, click Add, select that folder, then click Done.  
 &#10003;	The script appears as Script › BlackRig › Despike.  
 
+OR, for auto update:
+
+The URL to use for the PixInsight scripts automatic upload:
+
+https://raw.githubusercontent.com/erellaz/SatelliteTrailRemover/refs/heads/main/updates/
+Note 1: the url for PixInsight updates must have a trailing slash to work (if the url is copied into a forum or a web page, those editors may automatically drop the trailing slash).
+
+Note 2: if you try to access the second url via a browser you get a 404 error, this is an expected behavior, the same as with all other PixInsight scripts installed or updated via url.
+
+Note 3: a script that goes into Model Builder (so the script that integrates into WBPP) cannot be signed: Signing needs a #feature-id line, while the builder explicitly forbids to have one. So all Pipeline builder scripts will show a warning “no valid signature”. The interactive scripts, however, are signed with my developer ID.
+
+1, 2 and 3 are well documented problems all PixInsight developers have to contend with. It is up to the PixInsight Development Team to do something about it. The alternative is to copy the scripts from the GitHub repo directly (first link), but then you lose the automatic updates functionality.
+
 #  Input data for the script
 &#10003;	A linear mono master: integrated from registered subs and not stretched. RGB images are not implemented: extract the channels first and run Despike on each channel.  
 &#10003;	Stars with spikes from straight spider vanes: vanes across the aperture (a 4-vane cross gives 4 spikes, also tested on 3 vanes with 6 spikes, eg: Moana telescope), each vane a single plate or a double one. Other spikes (curved vanes, a mask, internal reflections) are not modelled.  
